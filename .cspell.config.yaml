@@ -1,0 +1,53 @@
+version: "0.2"
+language: en,en-GB
+caseSensitive: false
+enableGlobDot: true
+useGitignore: true
+
+import:
+  - "@cspell/dict-clojure/cspell-ext.json"
+
+dictionaryDefinitions:
+  - name: project
+    path: .cspell/project-words.txt
+    description: Names and terminology specific to this repository
+    addWords: true
+  - name: groovy-words
+    path: .cspell/groovy-words.txt
+    description: Groovy and Spock API vocabulary harvested from Groovy 6.0.1 and Spock 2.5
+
+  - name: prolog-words
+    path: .cspell/prolog-words.txt
+    description: SWI-Prolog predicate vocabulary harvested from SWI-Prolog 11.0.1
+    addWords: false
+
+dictionaries:
+  - project
+  - bash
+  - python
+  - companies
+  - computing-acronyms
+  - en-common-misspellings
+  - filetypes
+  - git
+  - softwareTerms
+  - software-tools
+
+# python comes bundled and clojure via the import above; both attach per file type.
+# No Groovy dictionary exists, so borrow java (as @cspell/dict-kotlin does) plus the harvested word list.
+languageSettings:
+  - languageId: groovy
+    dictionaries:
+      - java
+      - groovy-words
+
+# .pl is Perl to cspell; this repository uses it for Prolog only.
+overrides:
+  - filename: "**/*.pl"
+    dictionaries:
+      - prolog-words
+
+ignorePaths:
+  - .git/**
+  - .cspell/**
+  - node_modules/**

@@ -1,0 +1,28 @@
+# Repository and people
+Herdr
+Oldes
+skillshare
+turboBasic
+
+# Tools and their config vocabulary
+babashka
+cpcache
+failon
+groovyc
+kondo
+plunit
+prek
+swipl
+taplo
+Temurin
+venv
+
+# Rebol
+dirize
+rebol
+
+# Other words
+bksp
+foldl
+ghcup
+runghc

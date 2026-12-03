@@ -1,0 +1,4 @@
+;; Every day's solution is `(ns solution)` because run.sh starts it with `--main solution`.
+;; Linted together, the days redefine one namespace, so cross-file var resolution is
+;; meaningless. Each day lints clean on its own.
+{:linters {:unresolved-var {:level :off}}}

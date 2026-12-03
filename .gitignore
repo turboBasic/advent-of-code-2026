@@ -1,0 +1,25 @@
+.DS_Store
+
+# Puzzle inputs are personal; AoC asks that they are not published
+inputs.md
+inputs.txt
+
+# Temporary files
+tmp/
+
+# Python
+.venv/
+__pycache__/
+.ruff_cache/
+
+# Clojure
+.cpcache/
+.clj-kondo/.cache/
+.lsp/
+
+# Haskell
+*.hi
+*.o
+
+# Node (CSpell dictionaries)
+node_modules/

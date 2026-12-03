@@ -1,0 +1,76 @@
+# Groovy vocabulary for cspell. No Groovy dictionary exists in cspell-dicts or on npm (checked 2026-12-03).
+# Source: public API identifiers (javap -public) of Apache Groovy 6.0.1 (groovy, json, xml, sql, nio, datetime,
+# templates, yaml, toml, csv, ginq, macro, contracts, test, cli-picocli, typecheckers) and Spock 2.5-groovy-6.0
+# (spock-core, SHA-1 4e9766b7d87c9dec4ee99de40bb6494650c75496); both Apache-2.0.
+# Kept only words that cspell with the `java` dictionary does not already accept, minus HTML entity names, parser/
+# bytecode internals, shaded third-party names and spelling errors in the API (inital, paramter, preceeding, ...).
+andnot
+annotable
+antlr
+autoboxing
+autocloseable
+bitnot
+chrono
+classnode
+cmdline
+codegen
+compilestatic
+configurator
+copywith
+defmacro
+downto
+evals
+expando
+expandos
+finalizable
+funcs
+gcontracts
+ginq
+groovydoc
+gstring
+hamcrest
+instantiator
+intdiv
+interceptable
+javac
+jcmd
+jdks
+jstack
+klazz
+lpad
+lshift
+metaclass
+multiset
+ncurry
+newify
+ntile
+opentest
+picocli
+powerassert
+rcurry
+rollup
+rshift
+selftype
+slashy
+slurpersupport
+spockframework
+sprintf
+stax
+stddev
+stdev
+stdevp
+stubber
+sysprop
+tailrec
+trunc
+typecheckers
+typehandling
+uncapitalize
+uncurried
+unexpand
+unwrapper
+upto
+urshift
+vararg
+vargs
+vetoable

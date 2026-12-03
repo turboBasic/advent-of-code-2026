@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "CSpell dictionaries that are not bundled with cspell; install with `just deps`",
+  "devDependencies": {
+    "@cspell/dict-clojure": "2.0.9"
+  }
+}

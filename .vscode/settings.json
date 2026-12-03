@@ -1,0 +1,8 @@
+{
+    "python.analysis.extraPaths": ["./shared/python"],
+    "haskell.manageHLS": "PATH",
+    "haskell.serverExecutablePath": "${workspaceFolder}/.vscode/hls-wrapper.sh",
+    "[markdown]": {
+        "files.trimTrailingWhitespace": false
+    }
+}

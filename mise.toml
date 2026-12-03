@@ -1,0 +1,40 @@
+[settings]
+lockfile = true
+
+[tools]
+clj-kondo = "2026.12.01"
+clojure = "1.12.7.1681"
+ghc = "9.14.1"
+"github:Oldes/Rebol3" = { version = "3.22.1", bin = "rebol3", platforms = { linux-arm64 = { asset_pattern = "rebol3-bulk-linux-arm64.gz" }, linux-x64 = { asset_pattern = "rebol3-bulk-linux-x64.gz" }, macos-arm64 = { asset_pattern = "rebol3-bulk-macos-arm64.gz" }, macos-x64 = { asset_pattern = "rebol3-bulk-macos-x64.gz" }, windows-x64 = { asset_pattern = "rebol3-bulk-windows-x64.exe" } } }
+"github:haskell/haskell-language-server" = "2.15.0.0"
+groovy = "6.0.1"
+java = "temurin-25"
+just = "1.59.0"
+node = "26"
+"npm:cspell" = "10.7.0"
+"npm:markdownlint-cli2" = "0.24.2"
+"npm:npm-groovy-lint" = "19.0.1"
+ormolu = "0.9.0.0"
+"pipx:commitizen" = { version = "4.19.3", python = "3.15" }
+"pipx:yamllint" = { version = "1.38.0", python = "3.15" }
+prek = "0.6.0"
+python = "3.15"
+ruff = "0.17.6"
+taplo = "0.10.0"
+uv = "0.13.12"
+
+[tasks.lint]
+description = "Run all project lint and formatting hooks"
+run = "just lint"
+
+[tasks.test]
+description = "Check the agent instruction pointers"
+run = "just test"
+
+[tasks.ci]
+description = "Run lint and test"
+depends = ["lint", "test"]
+
+[tasks."engine:fmt"]
+description = "Format TOML and Just files"
+run = "taplo fmt mise.toml .cz.toml && just --fmt"

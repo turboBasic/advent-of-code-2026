@@ -1,0 +1,7 @@
+{
+  "name": "mise-npm-install",
+  "private": true,
+  "dependencies": {
+    "npm-groovy-lint": "19.0.1"
+  }
+}
