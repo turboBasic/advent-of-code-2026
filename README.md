@@ -22,6 +22,10 @@ Run the same checks as CI with `mise run ci`, or run `mise run lint` and `mise r
 
 ## Solutions
 
+- [Day 1 (Clojure)](day01/clojure/solution.clj)
+- [Day 1 (Groovy)](day01/groovy/solution.groovy)
+- [Day 1 (Rebol)](day01/rebol/solution.r3)
+
 ## Layout
 
 - `dayNN/{python,groovy,clojure,haskell,rebol,prolog}/` holds one solution per language.
