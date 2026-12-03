@@ -1,0 +1,25 @@
+{
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD060": {
+      "style": "aligned"
+    }
+  },
+  "gitignore": true,
+  "globs": [
+    "**/*.md"
+  ],
+  "overrides": [
+    {
+      "filter": [
+        "CLAUDE.md",
+        ".github/copilot-instructions.md"
+      ],
+      "config": {
+        "MD041": false
+      },
+      "combine": "merge"
+    }
+  ]
+}

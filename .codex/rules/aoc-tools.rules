@@ -1,0 +1,8 @@
+# Out-of-sandbox execution for the AoC toolchain; all other git remote writes stay blocked.
+prefix_rule(pattern=["git", "push"], decision="forbidden", justification="No remote writes without explicit instruction")
+prefix_rule(pattern=["mise"], decision="allow")
+prefix_rule(pattern=["prek"], decision="allow")
+prefix_rule(pattern=["uv"], decision="allow")
+prefix_rule(pattern=["groovy"], decision="allow")
+prefix_rule(pattern=["java"], decision="allow")
+prefix_rule(pattern=["git"], decision="allow")
