@@ -3,6 +3,7 @@ babashka
 Clojure
 commitizen
 cpcache
+dirize
 failon
 Groovy
 groovyc
