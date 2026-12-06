@@ -33,6 +33,7 @@ Run the same checks as CI with `mise run ci`, or run `mise run lint` and `mise r
 - [Day 4 (Python)](day04/python/solution.py)
 - [Day 5 (Clojure)](day05/clojure/solution.clj)
 - [Day 5 (Python)](day05/python/solution.py)
+- [Day 6 (Haskell)](day06/haskell/Solution.hs)
 
 ## Layout
 
