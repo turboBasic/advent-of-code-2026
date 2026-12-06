@@ -29,6 +29,8 @@ Run the same checks as CI with `mise run ci`, or run `mise run lint` and `mise r
 - [Day 2 (Python)](day02/python/solution.py)
 - [Day 3 (Prolog)](day03/prolog/solution.pl)
 - [Day 3 (Rebol)](day03/rebol/solution.r3)
+- [Day 4 (Groovy)](day04/groovy/solution.groovy)
+- [Day 4 (Python)](day04/python/solution.py)
 
 ## Layout
 
